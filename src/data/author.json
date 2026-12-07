@@ -4,14 +4,11 @@
     "location": "London, UK",
     "avatar": "jon.png",
     "email": "lazarini.jonathan@gmail.com",
-    "telephone": "+44 7 446 130 301",
     "website": {
         "link": "website",
         "url": "https://my-site-beta-gilt.vercel.app/"
     },
-    "recommendations": {
-        "link": "https://www.linkedin.com/in/jonathanlazarini/details/recommendations/"
-    },
+    "recommendations": "https://www.linkedin.com/in/jonathanlazarini/details/recommendations/",
     "skills": [
         "Javascript / ES6 / Ts",
         "AWS / Azure",
@@ -29,7 +26,7 @@
     "soft_skills": [
         "Project Management",
         "Agile",
-        "Kaban",
+        "Kanban",
         "Lean"
     ],
     "tools": [
@@ -45,7 +42,6 @@
         "Axure RP",
         "Miro",
         "Sketch / InVision"
-
     ],
     "languages": [
         {
@@ -76,6 +72,5 @@
             "user": "JonathanLazarini",
             "url": "https://www.linkedin.com/in/jonathanlazarini/"
         }
-    ],
-    "recommendations": "https://www.linkedin.com/in/jonathanlazarini/details/recommendations/"
+    ]
 }
