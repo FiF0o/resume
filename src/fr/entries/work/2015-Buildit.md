@@ -1,14 +1,14 @@
 ---
-title: Ingenieur Front End - (Consultant Principal)
+title: Ingénieur front-end - (Consultant principal)
 organization: Buildit
 location: Londres, Royaume-Uni
 start: 2015-04-30
 end: 2020-02-01
 ---
 
-Ingénieur front-end responsable de la transformation des applications web clients — refactoring, mentorat, mise en œuvre des meilleures pratiques de codage pour la livraison de fonctionnalités et le TDD.
+Buildit est un studio international de transformation par l’ingénierie au sein de Wipro Digital, présent à Londres, Édimbourg, Dublin, New York, Denver et Bangalore.
+J’ai rejoint l’équipe d’ingénierie front-end lors du rachat de Designit par Wipro Digital. Les clients étaient des banques de détail britanniques et irlandaises.
 
-Travail sur des comptes du secteur financier (Lloyds Banking Group) en tant qu’ingénieur front-end utilisant la stack React et Node.js. Implémentation de fonctionnalités, tests unitaires et tests e2e. Soutien et facilitation des équipes pour permettre un travail transversal (Design, Développement, Identité de marque).
+Ingénieur front-end au service de la transformation des applications web clients : refactoring, mentorat, bonnes pratiques de développement pour la livraison de fonctionnalités, et TDD.
 
-Membre de l’équipe centrale et développeur contribuant à la création d’un Design System multi-marques, utilisant Sketch et des stacks front-end JavaScript comme React, Storybook ainsi que divers frameworks CSS.
-L’équipe est responsable de la cohérence des designs et des marques sur l’ensemble des applications web des clients Lloyds, en coordination avec les équipes design, identité de marque et conformité, ainsi que du processus de validation. Les bibliothèques sont utilisées par des centaines de designers et développeurs à travers Lloyds.
+J’ai fait le lien entre design et développement pour définir de nouvelles méthodes de travail et des équipes pluridisciplinaires, sur des comptes des services financiers avec React et Node.js : développement de fonctionnalités, tests unitaires et de bout en bout, et facilitation du travail transverse entre design, développement, marque et conformité.

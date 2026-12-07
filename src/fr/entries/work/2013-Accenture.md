@@ -1,5 +1,5 @@
 ---
-title: Consultant UX - (Manager Associe)
+title: Consultant UX - (Manager associé)
 organization: Accenture Digital
 organizationUrl: https://www.accenture.com/gb-en
 location: Londres, Royaume-Uni
@@ -7,8 +7,8 @@ start: 2013-07-01
 end: 2014-11-01
 ---
 
-J’ai rejoint Accenture Mobility, une entité d’Accenture Digital, où j’étais en charge de missions de conseil en management ainsi que de la gestion de consultants associés.
-J’ai participé à des projets de mobilité (web & natif) visant principalement à concevoir des expériences utilisateurs dans divers secteurs tels que l’énergie, les télécommunications, le retail et la banque pour des comptes globaux à travers le monde (Europe, USA, Chine).
+J’ai rejoint Accenture Mobility, entité d’Accenture Digital, avec des responsabilités de conseil en management et l’encadrement de consultants associés.
+J’ai travaillé sur des projets mobiles (web et applications natives), en concevant des expériences utilisateur dans l’énergie, les télécoms, la distribution et la banque pour des comptes internationaux en Europe, aux États-Unis et en Chine.
 
-Responsable de la définition des stratégies UX pour les clients ainsi que des périmètres des projets, en menant des activités UX opérationnelles allant de la recherche au prototypage complet et aux tests.
-Soutien aux équipes avant-vente et aux comptes clients pour présenter les approches UX. Les tâches opérationnelles comprenaient la gestion des parties prenantes, la définition de roadmap produit, des activités de recherche (qualitatives et quantitatives) telles que les tests d’utilisabilité, les tests utilisateurs, les questionnaires en ligne, l’analyse des données (analytics) et la conception.
+Responsable de la définition de la stratégie UX et du périmètre des projets pour les clients, ainsi que de l’UX opérationnelle, de la recherche au prototypage complet et aux tests.
+J’ai accompagné l’avant-vente et les équipes de compte pour présenter l’approche UX. Le travail opérationnel comprenait la gestion des parties prenantes, les roadmaps produit, la recherche qualitative et quantitative (tests d’utilisabilité, tests utilisateurs, questionnaires en ligne, analytics) et la conception.

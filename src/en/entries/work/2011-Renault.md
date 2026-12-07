@@ -7,9 +7,7 @@ start: 2011-07-01
 end: 2012-04-01
 ---
 
-Renault is a French multinational automobile manufacturer.
-I joined the HFE & Ergonomics department in charge of creating product specifications and testing and was assigned to projects for cars ranging from 15 to €45k.
-Main projects included the MMI/HMI specifications of their new gear shit as well as working closely with product design teams for its design and implementation.
-I also created specifications for their suppliers to implement to new generation of touch screens (7' & 9') to be embedded in the dashboards as well as its information architecture and design (wirefames & UI). Worked closely with the researchers to follow up on user testing sessions and market/competitor research.
-
-This was the most challenging environement I have ever worked with.
+Renault is a French multinational car manufacturer.
+I joined the human factors and ergonomics department, which creates and tests product specifications, working on cars priced €15k–45k.
+Main projects included the HMI specifications of a new gear selector, working closely with the product design teams on its design and implementation.
+I also wrote supplier specifications for a new generation of 7-inch and 9-inch dashboard touch screens, with their information architecture and design (wireframes and UI), and worked closely with researchers on user testing and market and competitor research.

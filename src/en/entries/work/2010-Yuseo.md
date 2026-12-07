@@ -7,10 +7,10 @@ start: 2010-11-01
 end: 2011-07-01
 ---
 
-Yuseo is the french leader of digital experience and research using propriatary tools enabling companies to make strategic and operational decisions through design thinking, user centric approaches. I was involved in performing any tasks, activites relative to UX research (qualitative and quantitave).
+Yuseo is a French leader in digital experience research, using proprietary tools that help companies make strategic and operational decisions through design thinking and user-centred approaches. I carried out the full range of UX research activities, qualitative and quantitative.
 
-Screening, emailing, running and organising sessions, reports and client presentations, eye tracking, card sorting, various ergonomics online questionnaires , MVT & AB Testing, usability testing, user testings.
-I was creating online surveys to feed a prioprietary database assessing UX trends and competitors known as the 'UX Barometer'. I was also responsible of writting sections of UX research and findings in the UX barometer white book. Helping the marketing team running online campaigns through emailing tools.
+Screening, emailing, running and organising sessions, reports and client presentations, eye tracking, card sorting, online ergonomics questionnaires, MVT and A/B testing, usability and user testing.
+I built online surveys feeding a proprietary database of UX trends and competitors (the "UX Barometer") and wrote sections of its annual white paper. I also helped the marketing team run online campaigns through emailing tools.
 
-Low level wireframing for clients after ideation stages, experience mapping and product roadmap definition.
-Clients included Air France, Axa, Paypal, Deezer, Sunweb, Bottega Veneta, Dior, LVMH, Philips.
+Low-fidelity wireframing for clients after ideation, experience mapping and product roadmap definition.
+Clients included airlines, insurers, payment and music-streaming platforms, travel companies and luxury brands.
